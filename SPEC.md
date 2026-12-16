@@ -56,23 +56,27 @@ Adoption gap(t) = F(t) - B(t)
 
 AI Time exists to measure that gap, explain its causes, and identify ways to shrink it.
 
-## The infrastructure problem: fiber, not phone lines
+## The human infrastructure problem: fiber, not phone lines
 
-The adoption gap is often misdiagnosed as a software problem. A business tries to install AI on top of workflows and systems designed for an earlier era, just as installing a modern communications service over old phone lines would preserve the limits of the copper network.
+The core bottleneck is not initially the software infrastructure. It is the **human infrastructure of the business**.
+
+A business of 5,000–6,000 people has a finite capacity to notice, understand, discuss, validate, teach, approve, and apply change. If six months of AI news takes that organization two years to consume, then the collective business is operating at a 4× delay relative to the frontier.
 
 The analogy is:
 
-- **Phone lines:** siloed applications, manual handoffs, batch data, brittle integrations, identity scattered across systems, and approvals that require humans to move information between queues.
-- **Fiber:** an AI-native foundation with accessible data, reliable APIs and events, strong identity, observable workflows, policy enforcement, adequate compute, and interfaces designed for both people and agents.
-- **AI applications:** the services that run on that foundation.
+- **Phone lines:** information travels slowly through existing organizational paths—meetings, presentations, email, training, policy review, budgets, and management layers.
+- **Fiber:** the organization can rapidly distribute context, build shared understanding, test implications, and route useful knowledge to the people who can act on it.
+- **AI adoption:** not merely installing a tool, but collectively metabolizing what the tool changes.
 
-The strategic mistake is to start with isolated AI features before building the substrate that lets intelligence move through the business. The result is a collection of demos connected to yesterday's infrastructure: impressive locally, slow and expensive at scale.
+The strategic problem is therefore one of **collective cognition and attention bandwidth**. The news arrives continuously, but the business can only consume it through human processes. By the time the organization understands one wave, the frontier has moved several waves ahead.
 
-The principle is therefore:
+The principle is:
 
-> **Do not install AI phone lines. When rebuilding the infrastructure, start with fiber.**
+> **Do not install phone lines for knowledge. Start with fiber for collective understanding.**
 
-This does not mean replacing everything at once or ignoring legacy systems. It means designing the transition layer around the capabilities the next generation requires, so legacy systems become connected endpoints rather than the architecture's permanent center.
+The goal is not to force 5,000 people to read everything. It is to create a system that compresses signal, builds shared mental models, identifies which roles are affected, and turns relevant discoveries into safe experiments and decisions.
+
+Technology infrastructure still matters, but it is downstream of this human intake problem. The first question is not “Can we deploy the model?” It is “Can the organization consume and coordinate around what the model makes possible?”
 
 ## Open questions
 
