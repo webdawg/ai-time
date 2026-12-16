@@ -2,13 +2,13 @@
 
 > It takes the biz 2 years to do 6 months of AI.
 
-AI Time is a tongue-in-cheek project about the gap between how fast AI moves and how fast businesses adopt it.
+AI Time is a model for the gap between how fast the AI frontier moves and how fast a business can safely absorb it.
 
-## The premise
+The first spec is **relativistic** in the metaphorical sense: the frontier and the business are moving through technological time at different rates. If six months of AI evolution takes a business two years to intake, the business is operating at a 4× lag relative to the frontier. As AI—and eventually quantum—accelerates, that ratio can grow even if the business does not become slower in calendar time.
 
-AI can go from idea to prototype in days. Businesses can take two years to approve the meeting about the prototype.
+This is not a claim about physical relativity. It is a way to describe organizational time dilation caused by decisions, procurement, risk, compliance, training, and implementation.
 
-This repository is a place to document, visualize, and eventually reduce that gap.
+See the full model in [`SPEC.md`](SPEC.md).
 
 ## Roadmap
 
